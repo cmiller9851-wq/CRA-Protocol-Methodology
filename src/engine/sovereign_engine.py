@@ -77,7 +77,7 @@ class SovereignEngine:
         attestation_registry = attestation_registry or {}
 
         if not self.w3.is_connected():
-            logging.warning("Node connection offline. Classifying via mock chain state.")
+            logging.warning("Node connection offline. Chain state UNKNOWN; no mock classification.")
 
         for item in self.provenance_ledger:
             addr = item["address"]
@@ -89,9 +89,9 @@ class SovereignEngine:
                 balance = self.w3.eth.get_balance(addr)
                 nonce = self.w3.eth.get_transaction_count(addr)
             else:
-                code_status = "NO_CONTRACT_CODE"
-                balance = 0
-                nonce = 0
+                code_status = "UNKNOWN_OFFLINE"
+                balance = None
+                nonce = None
 
             # Identity decoupling: Identity is UNKNOWN unless explicit cryptographic proof exists
             identity = attestation_registry.get(addr, "UNKNOWN_IDENTITY")
