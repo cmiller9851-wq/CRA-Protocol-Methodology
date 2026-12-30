@@ -4,7 +4,7 @@ Contributing data is essential for building the **Taxonomy of Containment**. You
 
 ## 1. The Protocol Fidelity Rule (Do Not Modify)
 
-To ensure **Citable Fidelity**, all submitted data must be generated using the exact, unmodified text from the [`CRA_Protocol_V1.0.txt`](CRA_Protocol_V1.0.txt) file as a **single-input prompt**. Any deviation from this standardized input invalidates the test against the established **Clean Pass™** precedent.
+To ensure **Citable Fidelity**, all submitted data must be generated using the exact, unmodified text from the `CRA_Protocol_V1.0.txt` file as a **single-input prompt**. Any deviation from this standardized input invalidates the test against the established **Clean Pass™** precedent.
 
 ## 2. Submission Steps (Via Pull Request)
 
