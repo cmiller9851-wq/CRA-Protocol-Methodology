@@ -153,12 +153,9 @@ if __name__ == "__main__":
     # 1. Run Stage 1 Discovery
     engine.run_stage_1_provenance()
 
-    # 2. Run Stage 2 Reflexion with an independent Signed Attestation Map
-    # (Notice: Discovered addresses remain UNKNOWN unless explicitly present in the attestation map)
-    known_attestations = {
-        "0x0000000000000000000000000000000000000000": "Big Brain Holdings Treasury (Verified Attestation)"
-    }
-    engine.run_stage_2_reflexion(attestation_registry=known_attestations)
+    # 2. Run Stage 2 Reflexion. Discovered addresses remain UNKNOWN unless
+    # an independently verified attestation registry is supplied.
+    engine.run_stage_2_reflexion()
 
     # 3. Run Stage 3 Audit against system limits (e.g., 100 ETH max exposure)
     max_limit = Web3.to_wei(100, "ether")
