@@ -42,5 +42,5 @@ CRA™, Conceptual Laundering™, Clean Pass™, Sovereign Authorship Protocol�
 ## 6. Administrative Contact
 **Cory Miller** Founder/CEO, QuickPrompt Solutions™  
 Entity: God's Chosen 1 | vccmac  
-Correspondence: quickpromptsolutions@yahoo.com  
+Correspondence: REDACTED_EMAIL  
 Sovereign Log: https://swervincurvin.blogspot.com
